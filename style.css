@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    background: url(img/background.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+main{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.container0 {
+    display: flex;
+    height: 100%;
+
+}
+.container {
+    margin-left: 330px;
+    margin-right: 100px;
+    margin-top: 30px ;
+    color: white;
+    width: 100%;
+    max-width: 400px;
+}
+.logo {width: 50px;}
+.container-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 120px;
+}
+.container-logo h1 {
+    color: white;
+    font-size: 48px;
+}
+h3 {
+    margin-top: 35px;
+    color: white;
+    text-align: center;
+}
+.gameimg {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px ;
+    object-fit: cover;
+}
+.game {
+    margin-top: 20px;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.game div {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius:10px ;
+    display: flex;
+    width: 300px;
+    justify-content: center;
+}
+.gametext {
+    display: flex;
+    flex-direction: column;
+}
+.gametext p {
+    color: rgb(166, 166, 166);
+    text-align: center;
+}
+h4 {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* LOGIN */
+.login {
+   display: flex;
+   justify-content: center;
+   text-align: center;
+   
+}
+.login-box {
+    text-align: left;
+    margin-top: 150px;
+    height: 500px;
+    width: 350px;
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 30px;
+}
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.p1 {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+a {
+    text-decoration: none;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+.btn-main {
+    width: 100%;
+    padding: 12px;
+    background: #6d4aff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.or {
+    text-align: center;
+    margin: 10px 0;
+    opacity: 0.7;
+}
+
+.btn-google {
+    width: 100%;
+    padding: 12px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
